@@ -1,0 +1,37 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/themes.css"><link rel="stylesheet" href="css/styles.css">
+<script src="js/config.js"></script><script src="js/products.js"></script>
+<title>Checkout | GALUM</title></head>
+<body data-page="checkout">
+<main class="wrap">
+  <div class="page-head"><p class="eyebrow">Checkout</p><h1>Complete your order</h1><p class="muted">No online payment — we call you to confirm the order and delivery.</p></div>
+  <div class="checkout">
+    <form id="checkout-form" novalidate>
+      <h3 style="margin-bottom:18px">Delivery details</h3>
+      <div class="form-grid">
+        <div class="field full"><label for="fullName">Full name *</label><input id="fullName" name="fullName" autocomplete="name"></div>
+        <div class="field"><label for="phone">Phone number *</label><input id="phone" name="phone" placeholder="01XXXXXXXXX" autocomplete="tel"></div>
+        <div class="field"><label for="email">Email *</label><input id="email" name="email" type="email" autocomplete="email"></div>
+        <div class="field"><label for="gov">Governorate *</label><select id="gov" name="gov"></select></div>
+        <div class="field"><label for="city">City / area *</label><input id="city" name="city"></div>
+        <div class="field full"><label for="address">Full delivery address *</label><textarea id="address" name="address" rows="3"></textarea></div>
+        <div class="field full"><label for="notes">Delivery instructions (optional)</label><textarea id="notes" name="notes" rows="2" placeholder="Building, floor, landmark…"></textarea></div>
+      </div>
+      <p class="error" id="form-error"></p>
+      <button class="btn btn-dark block" type="submit" style="margin-top:12px">Place order</button>
+    </form>
+    <div id="summary-wrap" class="summary-box"><h3 style="margin-bottom:16px">Order summary</h3><div id="summary"></div></div>
+  </div>
+  <div id="confirm" class="confirm" hidden>
+    <p class="eyebrow">Thank you</p>
+    <h1>Your order is received</h1>
+    <p>Order number: <strong id="confirm-no"></strong></p>
+    <p>Total: <strong id="confirm-total"></strong></p>
+    <p class="muted">We will call <span id="confirm-phone"></span> to confirm your order and delivery.</p>
+    <p style="margin-top:24px"><a class="btn" href="shop.html">Continue shopping</a></p>
+  </div>
+</main>
+<script src="js/app.js"></script>
+</body></html>

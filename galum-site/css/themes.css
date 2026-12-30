@@ -1,0 +1,34 @@
+/* ==========================================================
+   GALUM THEMES — the ONLY file you need to edit to change colours.
+   Each block defines the same variables. Pick one in js/config.js.
+   --c-bg        page background        --c-text     main text
+   --c-surface   cards / panels         --c-muted    secondary text
+   --c-line      borders                --c-dark     dark buttons/header bars
+   --c-dark-text text on dark           --c-accent   highlight (gold/silver)
+   --c-accent-text text on accent
+   ========================================================== */
+
+/* 1. Classic — black, white, gold */
+:root, [data-theme="classic"] {
+  --c-bg:#fbf9f5; --c-surface:#ffffff; --c-text:#111111; --c-muted:#6b6b6b;
+  --c-line:#e5e0d6; --c-dark:#0d0d0d; --c-dark-text:#f5f1e8;
+  --c-accent:#c9a54a; --c-accent-text:#0d0d0d;
+}
+/* 2. Navy Luxury — navy, white, silver */
+[data-theme="navy"] {
+  --c-bg:#f6f7fa; --c-surface:#ffffff; --c-text:#0f1f3a; --c-muted:#5d6b84;
+  --c-line:#d9dfea; --c-dark:#14284a; --c-dark-text:#eef1f6;
+  --c-accent:#b9bfc9; --c-accent-text:#0f1f3a;
+}
+/* 3. Editorial — black, ivory, grey */
+[data-theme="editorial"] {
+  --c-bg:#f3efe6; --c-surface:#fbf9f4; --c-text:#141414; --c-muted:#6e6a62;
+  --c-line:#d8d2c5; --c-dark:#141414; --c-dark-text:#f3efe6;
+  --c-accent:#8a8a8a; --c-accent-text:#141414;
+}
+/* 4. Minimal — white, black, neutral beige */
+[data-theme="minimal"] {
+  --c-bg:#ffffff; --c-surface:#fbf8f3; --c-text:#111111; --c-muted:#7a7266;
+  --c-line:#ebe5da; --c-dark:#111111; --c-dark-text:#ffffff;
+  --c-accent:#c8b596; --c-accent-text:#111111;
+}
